@@ -29,7 +29,7 @@ Type here
 - [ ] The change contains no raw credentials, API keys, or secrets
 
 ### Operations
-- [ ] Rollback is possible and the procedure is known
+- [ ] Rollback or other mitigations are considered
 - [ ] It has been confirmed that the correct environment is being updated
 - [ ] Monitoring and alerting have been considered and are in place for the relevant components
 
